@@ -16,6 +16,8 @@
   <a href="#-联系与支持--contact--support">联系 / Contact</a>
 </p>
 
+在 [**X @huahua11022**](https://x.com/huahua11022) 关注 VanGong，交流 AI 剧本创作与多智能体协作。 · Follow for AI screenwriting and agent workflows.
+
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg" />
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-brightgreen.svg" />
